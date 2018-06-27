@@ -1,1 +1,1 @@
-How to use KC
+[How to use KC]
